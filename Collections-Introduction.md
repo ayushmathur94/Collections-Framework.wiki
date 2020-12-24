@@ -1,4 +1,4 @@
-Collection res red
+Collection 
 - Root interface 
 - add()
 - remove()
