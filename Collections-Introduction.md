@@ -59,12 +59,11 @@ Imp. collection classes
 * Linked list 
 * Array List 
 * Vector 
-* Stack to 2 oldopivon
-& Priority Queue
-k .
-Hash Setro
-Linked Hash set of
-Tree Set soovivi
-K
-*
+* Stack
+* Priority Queue
+* Hash Set
+* Linked HashSet 
+* Tree Set
+
+
 __________________
