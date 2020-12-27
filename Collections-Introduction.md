@@ -1,4 +1,7 @@
-Collection 
+Collection <br/>
+
+                  java.util.Collection
+
 - Root interface 
 - add()
 - remove()
@@ -12,12 +15,18 @@ Collection
 - Queue
 - Dequeue 
 
-Collection -: 
- - used to group homogeneous and heterogeneous, duplicate and unique objects.
- - without size limitation.
+_**Collection**_
+
+         - used to group homogeneous and heterogeneous, duplicate and unique objects.
+
+         - without size limitation.
  - for carrying multiple objects at a time from one application to another application among MVC architecture.
  - Consistent API
  - provides basic set of interfaces.
  - No efforts in designing 
  - High performance implementation
- - All collection classes implements serializable 
+ - All collection classes implements serializable interface <br/>
+                 
+         java.io.Serializable
+
+ - Objects can be sent across network to remote computer
