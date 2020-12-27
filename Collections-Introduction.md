@@ -64,6 +64,24 @@ Imp. collection classes
 * Hash Set
 * Linked HashSet 
 * Tree Set
+* Hash Map 
+* Linked Hash Map
+* Tree Map 
+* Hash Table 
+* Properties 
+
+Set Interface
+* cannot contain duplicate elements
+* extends collection
+* Sub interfaces : 
+
+         SortedSet<E>
+
+         NavigableSet<E>
+
+classes implementing set are : 
+* HashSet
+* Linked HashSet
+*TreeSet
 
 
-__________________
