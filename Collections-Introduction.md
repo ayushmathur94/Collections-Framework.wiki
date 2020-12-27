@@ -70,6 +70,8 @@ Imp. collection classes
 * Hash Table 
 * Properties 
 
+______________
+
 Set Interface
 * cannot contain duplicate elements
 * extends collection
