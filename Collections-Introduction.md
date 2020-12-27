@@ -87,4 +87,18 @@ classes implementing set are :
 * TreeSet
 
 
+Methods :
+   1)  add()
+   Adds an object to the collection.
+
+   2) clear() 
+   Removes all objects from the collection
+
+   3) contains()
+     Return true if specified object is an 
+     element within the collection
+
+    4) isEmpty()
+   Returns true if this set contains no 
+   elements
 
