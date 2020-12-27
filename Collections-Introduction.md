@@ -6,12 +6,18 @@ Collection
 - is Empty() 
 -add All() of
 -java.util.Collection
-omrohreg sett
-set vitational List
-Sorted Setlla Queue
-Queue okrowelgi
-Dequeue euotretni
-used to group homogeneous
-A heberogeneous, duplicate
-dre unique objects?
-without size limitation
+- List                  
+- Set  
+- Sorted Set
+- Queue
+- Dequeue 
+
+Collection -: 
+ - used to group homogeneous and heterogeneous, duplicate and unique objects.
+ - without size limitation.
+ - for carrying multiple objects at a time from one application to another application among MVC architecture.
+ - Consistent API
+ - provides basic set of interfaces.
+ - No efforts in designing 
+ - High performance implementation
+ - All collection classes implements serializable 
