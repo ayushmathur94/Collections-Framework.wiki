@@ -15,4 +15,20 @@ Hash Set
 - It guarantees uniqueness by storing elements as keys with the same value always.
 
 
-- does not have any method to retrive
+- does not have any method to retrive the object from Hashset.
+
+- Only way to get object from the Hashset is a via Iterator.
+- When we create an objects of HashSet, it internally creates an instance of HashMap with default initial capacity to 16. 
+
+**Load factor & Capacity**
+- Hashset uses a constructor HashSet(int capacity) that represent how many elements can be stored in HashSet,the capacity may increase automatically when more elements to be stored.
+
+- Hashset uses another constructor HashSet(int capacity, float loadfactor)
+
+Loadfactor determines the point where the
+capacity of Hashset would be increased internally.
+
+eg. product of capacity and loadfactor is
+    101 * 0.5 = 50.5.
+
+it means that 
