@@ -31,4 +31,7 @@ capacity of Hashset would be increased internally.
 eg. product of capacity and loadfactor is
     101 * 0.5 = 50.5.
 
-it means that 
+it means that after storing 50th element into the Hashset, its capacity will be internally increased to store more
+elements.
+
+    HashSet -extends-> AbstractSet--implements--> Set -extends-> Collection -extends-> Iterable 
