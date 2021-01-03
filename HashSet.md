@@ -35,3 +35,21 @@ it means that after storing 50th element into the Hashset, its capacity will be 
 elements.
 
     HashSet -extends-> AbstractSet --implements--> Set -extends-> Collection -extends-> Iterable 
+
+_________________________________
+
+    public class HashSet<E> extends AbstractSet<E>
+    {
+    private transient HashMap<E, Object> map;
+    private static final Object PRESENT = new Object();
+
+     public HashSet(){
+     map = new HashMap<>();
+     }
+
+    public boolean add(E e)
+    { 
+    return map.put(e, PRESENT==null);
+    }
+    }
+
