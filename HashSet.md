@@ -67,12 +67,11 @@ It will associate Dummy value that is (new Object()) which is referred by object
         // some code
         }
 
-When invoked add() method in HashSet, Java internally checks the return value of map.put(key, value) method with the null value. , pc
-je public boolean add (ED
-fotowano of
-return map.put (e, en
-nully stosos PRESENT
-Cotto con el
-bueris
-If the method map. put (k,
-tore=null)
+When invoked add() method in HashSet, Java internally checks the return value of map.put(key, value) method with the null value. 
+         public boolean add(E e){
+       return map.put (e, PRESENT==null)
+       }
+
+ 
+- If the method map.put(k,v) returns null, then the method map.put(e,PRESENT==null)
+will return true internally 
