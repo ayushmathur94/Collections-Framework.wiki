@@ -61,10 +61,10 @@ _________________________________
 - When we create an object of HashSet, it will create an object of HashMap.We know that each key is unique in HashMap so, we pass the argument in the add(E e) method.
 We need to associate some value to the key
 It will associate Dummy value that is (new Object()) which is referred by object reference PRESENT.
-   
-    put(key k, value v)
-   {
-   // some code
-    }
+ 
+        put(key k, value v)
+         {
+        // some code
+        }
 
 When 
