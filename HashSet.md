@@ -9,7 +9,7 @@ Hash Set
 - initial default capacity of HashSet is 16 
 - load factor of Hashset is 0.75
 
-        public class HashSet<E> extends AbstractSet<E> implements Set<E> cloneable, Serializable
+        public class HashSet<E> extends AbstractSet<E> implements Set<E>, cloneable, Serializable
 
 
 - It guarantees uniqueness by storing elements as keys with the same value always.
