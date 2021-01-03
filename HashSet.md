@@ -34,4 +34,4 @@ eg. product of capacity and loadfactor is
 it means that after storing 50th element into the Hashset, its capacity will be internally increased to store more
 elements.
 
-    HashSet -extends-> AbstractSet--implements--> Set -extends-> Collection -extends-> Iterable 
+    HashSet -extends-> AbstractSet --implements--> Set -extends-> Collection -extends-> Iterable 
