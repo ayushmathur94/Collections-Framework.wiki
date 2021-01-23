@@ -13,3 +13,25 @@ of Set interface.
 - non synchronized ie. LinkedHashSet is not safe in multithreading system (Not Thread safe)
  
       public class LinkedHashSet<E> extends HashSet<E> implements Set<E>, cloneable, Serializable
+
+
+-------------------------------------
+
+
+import java.util.*
+class LinkedHashSet2 {
+
+public static void main(String arg[])
+{
+ 
+LinkedHashSet<String> al = new LinkedHash
+(string
+sets String
+to ad add C" Ravin); vildun!
+bis al add CVijay );
+et al. add("Ravi
+al ladd(" Ajay )
+Iterator <string> itr
+=
+
+
