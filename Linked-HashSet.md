@@ -24,12 +24,10 @@ class LinkedHashSet2 {
 public static void main(String arg[])
 {
  
-LinkedHashSet<String> al = new LinkedHash
-(string
-sets String
-to ad add C" Ravin); vildun!
+LinkedHashSet<String> al = new LinkedHashSet<String>();
+to ad add  (Ravi); vildun!
 bis al add CVijay );
-et al. add("Ravi
+et al.add("Ravi
 al ladd(" Ajay )
 Iterator <string> itr
 =
