@@ -25,11 +25,10 @@ public static void main(String arg[])
 {
  
 LinkedHashSet<String> al = new LinkedHashSet<String>();
-to ad add  (Ravi); vildun!
-bis al add CVijay );
-et al.add("Ravi
-al ladd(" Ajay )
-Iterator <string> itr
-=
+al.add(Ravi); 
+al.add(Vijay);
+al.add("Ravi");
+al.add("Ajay");
+Iterator<String> itr =
 
 
