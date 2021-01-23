@@ -18,17 +18,32 @@ of Set interface.
 -------------------------------------
 
 
-import java.util.*
-class LinkedHashSet2 {
+      import java.util.*
+      class LinkedHashSet2 {
 
-public static void main(String arg[])
-{
+      public static void main(String arg[])
+      {
  
-LinkedHashSet<String> al = new LinkedHashSet<String>();
-al.add(Ravi); 
-al.add(Vijay);
-al.add("Ravi");
-al.add("Ajay");
-Iterator<String> itr =
+      LinkedHashSet<String> al = new LinkedHashSet<String>();
+      al.add(Ravi); 
+      al.add(Vijay);
+      al.add("Ravi");
+      al.add("Ajay");
+    
+      Iterator<String> itr = al.iterator(); 
+     
+      while(itr.hasNext()) {
+      System.out.println(itr.next());
+       }
+        }
+          }
 
+ 
+     Output -: Ravi
+               Vijay
+               Ajay
+
+ 
+
+-Iteration over a LinkedHashSet requires time proportional to the size of the set regardless of its capacity.
 
