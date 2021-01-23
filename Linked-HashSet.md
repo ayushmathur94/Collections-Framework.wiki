@@ -5,3 +5,11 @@ HashSet.
 - maintains a doubly-linked List across all elements.
 - maintains insertion order.
 - When iterating through a HashSet the order is unpredictable, while a LinkedHashSet lets us iterate through the elements in the order in which they were inserted.
+- Hashtable and linked
+list implementation
+of Set interface.
+- contains unique elements only.
+- allows null value .
+- non synchronized ie. LinkedHashSet is not safe in multithreading system (Not Thread safe)
+ 
+      public class LinkedHashSet<E> extends HashSet<E> implements Set<E>, cloneable, Serializable
