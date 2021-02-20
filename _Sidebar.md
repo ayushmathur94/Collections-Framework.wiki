@@ -1,3 +1,19 @@
 [Set Interface](https://github.com/ayushmathur94/Collections-Framework/wiki/1.Set-Interface)
 
 [HashSet](https://github.com/ayushmathur94/Collections-Framework/wiki/2.HashSet)
+
+[Linked HashSet](https://github.com/ayushmathur94/Collections-Framework/wiki/3.Linked-HashSet)
+
+[TreeSet](https://github.com/ayushmathur94/Collections-Framework/wiki/4.TreeSet)
+
+[SortedSet Interface](https://github.com/ayushmathur94/Collections-Framework/wiki/5.-Sorted-Set-Interface)
+
+[Map Interface](https://github.com/ayushmathur94/Collections-Framework/wiki/6.-Map-Interface)
+
+[Map.Entry Interface](https://github.com/ayushmathur94/Collections-Framework/wiki/7.-Map.Entry-Interface)
+
+[SortedMap](https://github.com/ayushmathur94/Collections-Framework/wiki/8.Sorted-Map)
+
+[Comparator Interface](https://github.com/ayushmathur94/Collections-Framework/wiki/9.-Comparator-Interface)
+
+[Comparable Interface](https://github.com/ayushmathur94/Collections-Framework/wiki/10.-Comparable--Interface)
