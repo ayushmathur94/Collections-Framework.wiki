@@ -19,3 +19,5 @@
 [Comparator Interface](https://github.com/ayushmathur94/Collections-Framework/wiki/9.-Comparator-Interface)
 
 [Comparable Interface](https://github.com/ayushmathur94/Collections-Framework/wiki/10.-Comparable--Interface)
+
+[Concurrent Map Interface](https://github.com/ayushmathur94/Collections-Framework/wiki/11.-Concurrent-Map-Interface)
