@@ -28,4 +28,4 @@
 
 [**15.)** **Abstract Map Class**](https://github.com/ayushmathur94/Collections-Framework/wiki/Abstract-Map-Class)
 
-[16.) Linked HashMap](https://github.com/ayushmathur94/Collections-Framework/wiki/Linked-HashMap)
+[**16.)** **Linked HashMap**](https://github.com/ayushmathur94/Collections-Framework/wiki/Linked-HashMap)
