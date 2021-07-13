@@ -2,7 +2,7 @@
 
 [**1.)** **Set Interface**](https://github.com/ayushmathur94/Collections-Framework/wiki/1.Set-Interface)
 
-[**HashSet**](https://github.com/ayushmathur94/Collections-Framework/wiki/2.HashSet)
+[**2.)** **HashSet**](https://github.com/ayushmathur94/Collections-Framework/wiki/2.HashSet)
 
 [**Linked HashSet**](https://github.com/ayushmathur94/Collections-Framework/wiki/3.Linked-HashSet)
 
