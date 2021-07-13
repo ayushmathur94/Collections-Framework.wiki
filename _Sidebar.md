@@ -22,4 +22,4 @@
 
 [**Concurrent Map Interface**](https://github.com/ayushmathur94/Collections-Framework/wiki/11.-Concurrent-Map-Interface)
 
-[**10.)** **HashMap**](https://github.com/ayushmathur94/Collections-Framework/wiki/Hash-Map)
+[**13.)** **HashMap**](https://github.com/ayushmathur94/Collections-Framework/wiki/Hash-Map)
