@@ -33,3 +33,5 @@
 [**17.)** **Tree Map**](https://github.com/ayushmathur94/Collections-Framework/wiki/Tree-Map)
 
 [**18.)** **HashTable**](https://github.com/ayushmathur94/Collections-Framework/wiki/HashTable)
+
+[**19.)** **List Interface**](https://github.com/ayushmathur94/Collections-Framework/wiki/List-Interface)
