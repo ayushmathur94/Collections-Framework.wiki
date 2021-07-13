@@ -31,3 +31,5 @@
 [**16.)** **Linked HashMap**](https://github.com/ayushmathur94/Collections-Framework/wiki/Linked-HashMap)
 
 [**17.)** **Tree Map**](https://github.com/ayushmathur94/Collections-Framework/wiki/Tree-Map)
+
+[**18.)** **HashTable**](https://github.com/ayushmathur94/Collections-Framework/wiki/HashTable)
