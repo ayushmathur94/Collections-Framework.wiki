@@ -32,9 +32,9 @@
 
 <li><code> supports Generics and its the recommanded way to create an ArrayList.
 
-<pre><b> ArrayList Constructors 
+<pre><b> ArrayList Constructors </b>
 * public ArrayList()
 * public ArrayList(int initialCapacity)
-* public ArrayList(Collection<E>)
+* public ArrayList(Collection<E>) 
 
 </pre>
