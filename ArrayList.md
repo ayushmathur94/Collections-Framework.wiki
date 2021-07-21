@@ -18,14 +18,16 @@
 3.) By ListIterator interface
 4.) By for loop
 5.) By forEach() method
-6.) By forEachRemaining() method </pre>
+6.) By forEachRemaining() method 
+</pre>
 
 <li><code>We can retrive the first object/element of arraylist by index 0. </li>
 
-<li><code>Default capacity of ArrayList is 10. However, we can change the default capacity through its constructor or by calling ensureCapacity(int minCapacity) method. </li>
+<li><code>Default capacity of ArrayList is 10. However, we can change the default capacity through its constructor or by calling 
+    ensureCapacity(int minCapacity) method. </li>
 
-<li><code>ArrayList iterator and ListIterator implementation is fail-fast. If the list structure is modified after creating the iterator in any other way except the iterator methods, it will throw ConcurrentModificationException. </li>
+<li><code>ArrayList iterator and ListIterator implementation is fail-fast. If the list structure is modified after creating the iterator in any other way except the iterator methods, it will throw ConcurrentModificationException. 
 
-<code>
+<li><code>
 
 <code>
