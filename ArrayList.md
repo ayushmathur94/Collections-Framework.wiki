@@ -28,9 +28,9 @@
 
 <li><code> ArrayList iterator and ListIterator implementation is fail-fast. If the list structure is modified after creating the iterator in any other way except the iterator methods, it will throw ConcurrentModificationException. </li> 
 
-<li><code> provides random access to its elements as it works on index.
+<li><code> provides random access to its elements as it works on index. </li>
 
-<li><code> supports Generics and its the recommanded way to create an ArrayList.
+<li><code> supports Generics and its the recommanded way to create an ArrayList. </li>
 
 <pre><b> ArrayList Constructors </b>
 * public ArrayList()
